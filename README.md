@@ -60,3 +60,4 @@ The introduction
 1. [Wireless Communications Explained](https://www.wirelesscommunicationsexplained.com/)
 2. [Wireless Future Blog](https://ma-mimo.ellintech.se/)
 3. [More than Moore](https://morethanmoore.substack.com/)
+4. [Spectrum Notes](https://yixiaoyang-stu.github.io/spectrum-notes/) - Interactive OFDM and ISAC examples and annotated wireless research papers (in Chinese)
